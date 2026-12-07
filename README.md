@@ -29,5 +29,5 @@ Try it yourself: `curl https://councilof.ai/api/gspc` — every card, every sign
 
 ## About CSOAI
 
-CSOAI (Council of AI) is the UK's sovereign AI governance measurement body.
+CSOAI (Council of AI, operated by CSOAI Ltd, UK company 16939677) is an independent AI-behaviour measurement and evidence organisation.
 Live board: https://councilof.ai/board — 22 axes, signed, verifiable.
